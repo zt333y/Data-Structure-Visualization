@@ -1,0 +1,5 @@
+{
+  "name": "数据结构可视化学习工具 (Vue版)",
+  "description": "一个使用 Vue 3 开发的用于学习栈 (Stack) 和队列 (Queue) 数据结构的交互式教育工具，提供实时可视化效果。",
+  "requestFramePermissions": []
+}
